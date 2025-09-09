@@ -1,0 +1,273 @@
+@media (max-width: 1200px) {
+    .gallery-grid {
+        grid-template-columns: repeat(9, 1fr);
+    }
+
+    .card {
+        grid-column: span 3;
+    }
+}
+
+
+@media (max-width: 992px) {
+    .gallery-grid {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .card {
+        grid-column: span 3;
+    }
+
+    .navlink {
+        font-size: 22px;
+    }
+
+    .navlink p {
+        font-size: 1.4rem;
+    }
+
+    .between1 p {
+        font-size: 28px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .navdiv {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .linkdiv ul {
+        gap: 1.5rem;
+    }
+
+    .linkdiv ul li a {
+        font-size: 16px;
+    }
+
+    .header-img {
+        height: 150px;
+    }
+
+    .search-box {
+        width: 95%;
+    }
+
+    .search-box input {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .search-box button {
+        width: 50px;
+        font-size: 16px;
+    }
+
+    .between {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .between1 p {
+        font-size: 24px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+    }
+
+    .card {
+        grid-column: span 2;
+        margin: 5px 5px 20px;
+    }
+
+    .card-figure {
+        height: 120px;
+    }
+
+    .pagination {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .pagination .prev,
+    .pagination .next {
+        width: 150px;
+        height: 50px;
+        font-size: 14px;
+    }
+
+    .number {
+        gap: 10px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .detail-image {
+        max-height: 50vh;
+    }
+}
+
+
+@media (max-width: 640px) {
+    nav {
+        padding: 8px;
+    }
+
+    .navlink {
+        font-size: 20px;
+        gap: 0.5rem;
+        margin-right: 0;
+    }
+
+    .navlink p {
+        font-size: 1.2rem;
+    }
+
+    .logoimg {
+        width: 2rem;
+        height: 1.5rem;
+    }
+
+    .linkdiv ul {
+        gap: 1rem;
+    }
+
+    .linkdiv ul li a {
+        font-size: 14px;
+        padding: 6px;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .card {
+        grid-column: span 1;
+        margin: 5px 0 15px;
+    }
+
+    .card-figure {
+        height: 100px;
+    }
+
+    .overlay-box {
+        padding: 10% 20%;
+    }
+
+    .overlay-box p {
+        font-size: 14px;
+    }
+
+    .card-info {
+        font-size: 12px;
+        padding: 6px 8px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .navdiv {
+        gap: 10px;
+    }
+
+    .navlink {
+        font-size: 18px;
+        padding: 0.25rem 0.5rem;
+    }
+
+    .navlink p {
+        font-size: 1.1rem;
+    }
+
+    .linkdiv ul {
+        gap: 0.5rem;
+    }
+
+    .linkdiv ul li a {
+        font-size: 12px;
+        padding: 4px;
+    }
+
+    .header-img {
+        height: 120px;
+    }
+
+    .search-box {
+        width: 98%;
+    }
+
+    .search-box input {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    .search-box button {
+        width: 40px;
+        font-size: 14px;
+        padding: 6px 8px;
+    }
+
+    .between1 p {
+        font-size: 20px;
+        letter-spacing: 1px;
+    }
+
+    .between2 {
+        font-size: 14px;
+    }
+
+    .between2 button {
+        width: 30px;
+        height: 25px;
+        font-size: 12px;
+    }
+
+    .gallery-grid {
+        gap: 8px;
+    }
+
+    .card-figure {
+        height: 80px;
+    }
+
+    .card-info {
+        font-size: 10px;
+        padding: 4px 6px;
+    }
+
+    .pagination .prev,
+    .pagination .next {
+        width: 120px;
+        height: 40px;
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+
+    .pagination .page {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .number {
+        gap: 5px;
+    }
+
+    .social-icons a {
+        width: 25px;
+        height: 25px;
+        font-size: 12px;
+    }
+}
